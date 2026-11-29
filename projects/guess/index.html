@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guess a Number Game</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
@@ -14,27 +13,22 @@
         <h1>Number Guessing Game</h1>
         <p>Try and guess a number between 1 to 100</p>
         <p>You have 10 attempts to guess the right number</p>
-        </br>
+        <br>
 
         <form class="form">
-            <label for="Guess Field">Guess a Number</label>
+            <label for="guessfield">Guess a Number</label>
             <input type="text" id="guessfield" class="guessfield">
-            <input type="submit" id="subt" class="guessubmit">
+            <input type="submit" id="subt" value="Submit guess" class="guessubmit">
         </form>
-
+        
         <div class="resultparas">
-            <p>Previous guesses <span class="guesses"></span></p>
-            <p>Guesses remaing<span class="lastresults">10</span></p>
+            <p>Previous guesses: <span class="guesses"></span></p>
+            <p>Guesses remaining: <span class="lastresults">10</span></p>
             <p class="loworhi"></p>
-
-
         </div>
-
-
     </div>
 
-
-    <script src="script.js"></script>
+    <script src="revision2.js"></script>
 </body>
 
 </html>
