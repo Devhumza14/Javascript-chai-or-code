@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Async</title>
+</head>
+<body style="background-color: #414141; color: #fff;">
+    <h1>Chai Aur JavaScript</h1>
+    <button id="stop">Stop</button>
+    <button id="start">Start</button>
+    <script>
+        let timerID;
+        const printDate = function(str){
+            
+            console.log(str,Date.now())
+
+
+    }
+    
+    const buttonStart = document.getElementById("start").addEventListener("click",()=>{
+         timerID =  setInterval(printDate,1000,"Humza")
+      
+    })
+    
+
+
+
+    const buttonStop = document.querySelector("#stop").addEventListener("click",()=>{
+        clearInterval(timerID)
+    })
+
+    </script>
+    
+</body>
+</html>
