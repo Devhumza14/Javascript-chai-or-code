@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Api Request</title>
+</head>
+<body style="background-color: #414141; color: aliceblue;">
+
+    <div class="container">
+        <button id="click">Click</button>
+
+    </div>
+
+
+
+    
+    <script>
+        
+
+    
+
+
+
+        
+        
+
+        const reqURL = 'https://api.github.com/users/Devhumza14'
+
+    const xhr =   new XMLHttpRequest()
+    xhr.open('GET', reqURL)
+    xhr.onreadystatechange = function(){
+        console.log(xhr.readyState)
+        if(xhr.readyState === 4){
+
+        const data = JSON.parse(this.responseText)
+        // console.log(data)
+        
+            const button = document.querySelector("#click")
+        button.addEventListener("click",()=>{
+            const container = document.querySelector(".container")
+        const div = document.createElement("div")
+        div.className = "card"
+        div.innerHTML = `
+            <img src="${data.avatar_url}" alt="Profile Avatar" width="150">
+            <h3>${data.login}</h3>
+            <p>Followers: ${data.followers}</p>
+        `;
+        container.appendChild(div)
+        
+
+
+    })
+        
+            
+            
+        }
+    }
+    
+    xhr.send()
+    // Just remember the first letters of the 5 words: U-O-H-L-D (Unsent, Opened, Headers, Loading, Done) — "Users Often Hate Long Downloads."
+    </script>
+
+    
+</body>
+</html>
+
+
