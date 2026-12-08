@@ -8,5 +8,6 @@ String.prototype.trueLenght = function(){
 
 }
 
+"Humza".trueLenght()
 
 
